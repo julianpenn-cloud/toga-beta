@@ -35,10 +35,14 @@
     {
       "ymd": "2026-12-06",
       "opponent": "Carolina Panthers"
+    },
+    {
+      "ymd": "2026-12-10",
+      "opponent": "New England Patriots"
     }
   ],
-  "gameYmd": "2026-12-06",
+  "gameYmd": "2026-12-10",
   "won": true,
-  "opponent": "Carolina Panthers",
-  "checked": "2026-12-07T01:16:06Z"
+  "opponent": "New England Patriots",
+  "checked": "2026-12-11T17:06:09Z"
 }
